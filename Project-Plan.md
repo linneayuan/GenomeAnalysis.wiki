@@ -4,7 +4,7 @@ The aim of this project is to reproduce the study from the paper “Multi-omics 
 ## Method
 The main analysis that will be performed in this project are: 
 De novo assembly of sequences obtained by PacBio long read sequencing. 
-Transcriptomics analysis and differential expression analysis of L.ferriphilum grown in two different environments. 
+Transcriptomics analysis and differential expression analysis of _L.ferriphilum_ grown in two different environments. 
 
 Below is a table of the software that will be used for the different analyses and the estimated times. There are some time bottlenecks with the DNA assembly, alignment and differential expression analysis. 
 
