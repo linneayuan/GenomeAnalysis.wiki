@@ -1,5 +1,5 @@
 ## Aim 
-The aim of this project is to reproduce the study from the paper “Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilumT” to assemble a complete genome of L.ferriphilum and characterize different strategic adaptations of the lifestyle of the bacteria to survive its environment. This is useful for further understanding of the bacteria and how it can be used in industrial processes such as biomining.  
+The aim of this project is to reproduce the study from the paper “Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species _Leptospirillum ferriphilum_” to assemble a complete genome of _L.ferriphilum_ and characterize different strategic adaptations of the lifestyle of the bacteria to survive its environment. This is useful for further understanding of the bacteria and how it can be used in industrial processes such as biomining.  
 
 ## Method
 The main analysis that will be performed in this project are: 
