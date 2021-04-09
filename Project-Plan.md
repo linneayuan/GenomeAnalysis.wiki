@@ -28,7 +28,8 @@ The working directory will be organized with the following things in mind: Data 
 ## Time plan 
 The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following external deadlines are set for specific steps in this project: 
 
-15/4: Genome assembly and genome annotation 
+15/4: Genome assembly and genome annotation
+ 
 4/5: RNA mapping 
 
 It is hard to have estimates of further internal deadlines this early in the project but this will be updated later on when the data and methods have been explored a bit further. 
