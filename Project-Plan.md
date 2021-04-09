@@ -11,7 +11,7 @@ Below is a table of the software that will be used for the different analyses an
 * Reads quality control: Inside Canu, ~ 15 min per file 
 * DNA Assembly:  Canu, ~ 11,5 h
 * Assembly evaluation: Quast, < 15 min
-* RNA preprocessing: Trimmomatic, < 5 min
+* RNA preprocessing (trimming and quality check): Trimmomatic, < 5 min & FastQC
 * Aligner: BWA, ~ 5 h 
 * RNA Assembly: Trinity
 * Annotation: Prokka
