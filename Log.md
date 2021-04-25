@@ -8,12 +8,15 @@ Ran assembly through Canu: runtime 03:53:25
 
 
 14/4 
+
 Consensus from assembly:  contigs:	   2 sequences, total length 2630333 bp (including 0 repeats of total length 0 bp).
+
 MUMmer runs with assembly using a given reference (gives a graphical output): Output can be found in github, the assembly was good!  
 
 QUAST run with assembly (gives textual output): 
 
 Issues with github commit, accidentally removed all results when trying to push them and realizing they were too big. 
+
 Running assembly again. 
 
 To do: 
@@ -22,23 +25,38 @@ To do:
 * Annotate 
 
 15/4 
+
 Second assembly done: 1 sequences, total length 2574017 bp
+
 Redid mummer run
+
 Ran Quast
+
 Ran Prokka for annotation, summary: 
+
 contigs: 1
+
 bases: 2574017
+
 CDS: 2579 (paper 3: 2,541)
+
 CRISPR: 1
+
 rRNA: 6
+
 tRNA: 48
+
 tmRNA: 1
 
 
 25/4 
+
 BLASTn alignment of assembly and closely related strain ML-04
+
 FastQC of RNA reads before trimming 
+
 Trimmomatic on RNA raw data 
+
 https://blast-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Blast.cgi# 
 
 To do: 
