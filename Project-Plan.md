@@ -10,10 +10,10 @@ Below is a table of the software that will be used for the different analyses an
 
 * Reads quality control: Inside Canu, ~ 15 min per file 
 * DNA Assembly:  Canu, ~ 11,5 h
-* Assembly evaluation: Quast, < 15 min
+* Assembly evaluation: MUMmerplot and Quast, < 15 min
+* Synteny comparison: BLASTn, <10min 
 * RNA preprocessing (trimming and quality check): Trimmomatic, < 5 min & FastQC
 * Aligner: BWA, ~ 5 h 
-* RNA Assembly: Trinity
 * Annotation: Prokka
 * Differential expression analysis: Htseq, ~ 8 h
 
@@ -23,15 +23,20 @@ Pacbio long reads från DNA sequencing will be handled as well as Illumina RNA s
 ### Data handling
 In order to keep good organization over the course of the project, a few measures will be taken. The data will be stored so that it is interpretable by external parties and also so that it can be handled effectively. This will be done by, for instance, giving informative names, maintaining consistency, avoiding the use of spaces etc. The metadata will be stored in Excel sheets in a format that can be read by computers and that is understandable to external parties.  
 
-The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage. 
+The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage
 
 ## Time plan 
-The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following external deadlines are set for specific steps in this project: 
+The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following deadlines are set for specific steps in this project: 
 
-15/4: Genome assembly and genome annotation
+15/4: Genome assembly and genome annotation, assembly evaluation 
+
+25/4: Synteny comparison
+
+28/4: RNA reads pre-processing and quality control
  
 4/5: RNA mapping 
 
-It is hard to have estimates of further internal deadlines this early in the project but this will be updated later on when the data and methods have been explored a bit further. 
+11/5: Differential expression
+ 
 
 
