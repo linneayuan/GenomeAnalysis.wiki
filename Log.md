@@ -14,9 +14,9 @@ Issues with github commit, accidentally removed all results when trying to push 
 Running assembly again. 
 
 To do: 
-*Put assembly results in result folder 
-*Re-run MUMer and run quast on new assembly 
-*Annotate 
+* Put assembly results in result folder 
+* Re-run MUMer and run quast on new assembly 
+* Annotate 
 
 15/4 
 Second assembly done: 1 sequences, total length 2574017 bp
@@ -39,6 +39,6 @@ Trimmomatic on RNA raw data
 https://blast-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Blast.cgi# 
 
 To do: 
-*More detailed representation of directories and data files in the project plan 
-*Start writing report on GitHub 
-*Mapping
+* More detailed representation of directories and data files in the project plan 
+* Start writing report on GitHub 
+* Mapping
