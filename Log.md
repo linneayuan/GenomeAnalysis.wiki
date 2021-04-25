@@ -39,6 +39,6 @@ Trimmomatic on RNA raw data
 https://blast-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Blast.cgi# 
 
 To do: 
-More detailed representation of directories and data files in the project plan 
-Start writing report on GitHub 
-Mapping
+*More detailed representation of directories and data files in the project plan 
+*Start writing report on GitHub 
+*Mapping
