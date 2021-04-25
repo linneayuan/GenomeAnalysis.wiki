@@ -1,6 +1,9 @@
 9/4 
+
 Made directories 
+
 Set up soft links to raw data 
+
 Ran assembly through Canu: runtime 03:53:25
 
 
