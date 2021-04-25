@@ -1,4 +1,4 @@
-9/4 
+### 9/4 
 
 Made directories 
 
@@ -7,7 +7,7 @@ Set up soft links to raw data
 Ran assembly through Canu: runtime 03:53:25
 
 
-14/4 
+### 14/4 
 
 Consensus from assembly:  contigs:	   2 sequences, total length 2630333 bp (including 0 repeats of total length 0 bp).
 
@@ -24,7 +24,7 @@ To do:
 * Re-run MUMer and run quast on new assembly 
 * Annotate 
 
-15/4 
+### 15/4 
 
 Second assembly done: 1 sequences, total length 2574017 bp
 
@@ -49,7 +49,7 @@ tRNA: 48
 tmRNA: 1
 
 
-25/4 
+### 25/4 
 
 BLASTn alignment of assembly and closely related strain ML-04
 
