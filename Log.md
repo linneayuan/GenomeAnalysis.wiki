@@ -69,3 +69,5 @@ Trimmomatic on RNA raw reads
 
 ### 28/4
 Trimmomatic on RNA raw reads 
+Apparently only a few of the raw files needed to be trimmed to see how it works
+Started bwa alignment and samtools on the trimmed reads that we were given with the raw data 
