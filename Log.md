@@ -63,3 +63,9 @@ To do:
 * More detailed representation of directories and data files in the project plan 
 * Start writing report on GitHub 
 * Mapping
+
+### 27/4 
+Trimmomatic on RNA raw reads 
+
+### 28/4
+Trimmomatic on RNA raw reads 
