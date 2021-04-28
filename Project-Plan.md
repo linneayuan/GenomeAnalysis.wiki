@@ -13,9 +13,9 @@ Below is a table of the software that will be used for the different analyses an
 * Assembly evaluation: MUMmerplot and Quast, < 15 min
 * Synteny comparison: BLASTn, <10min 
 * RNA preprocessing (trimming and quality check): Trimmomatic, < 5 min & FastQC
-* Aligner: BWA, ~ 5 h 
+* Aligner (Mapping): BWA, ~ 5 h 
 * Annotation: Prokka
-* Differential expression analysis: Htseq, ~ 8 h
+* Differential expression analysis: Htseq, ~ 8 h, Deseq2
 
 ## Data
 Pacbio long reads från DNA sequencing will be handled as well as Illumina RNA sequencing reads, both obtained from bacterial samples. The PacBio sequencing data is 10,571 MB large and the Illumina RNA sequencing data is 22,601 MB large. 
