@@ -79,4 +79,5 @@ Trying to run BWA again after it failed
 Bwa failed last time, not enough space on my computer. Retried it using SNICTMP this time. 
 
 4/5
-Bwa failed again, trying to run again. 
+
+Bwa failed again, trying to run again. Disk quota exceeded again. 
