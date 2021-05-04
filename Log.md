@@ -72,13 +72,13 @@ Trimmomatic on RNA raw reads
 Apparently only a few of the raw files needed to be trimmed to see how it works
 Started bwa alignment and samtools on the trimmed reads that we were given with the raw data 
 
-## 29/4
+### 29/4
 Trying to run BWA again after it failed 
 
-## 3/5  
+### 3/5  
 Bwa failed last time, not enough space on my computer. Retried it using SNICTMP this time. 
 
-## 4/5
+### 4/5
 
 Bwa failed again, trying to run again. Disk quota exceeded again. 
 Trying new script, seems to be working. 
