@@ -57,7 +57,6 @@ FastQC of RNA reads before trimming
 
 Trimmomatic on RNA raw data 
 
-https://blast-ncbi-nlm-nih-gov.ezproxy.its.uu.se/Blast.cgi# 
 
 To do: 
 * More detailed representation of directories and data files in the project plan 
