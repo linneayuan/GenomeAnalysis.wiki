@@ -83,3 +83,9 @@ Bwa failed last time, not enough space on my computer. Retried it using SNICTMP 
 Bwa failed again, trying to run again. Disk quota exceeded again. 
 Trying new script, seems to be working. 
 Wrote script for htseq
+
+To do: 
+* Run fastq again (?)
+* Run htseq 
+* Run deseq
+
