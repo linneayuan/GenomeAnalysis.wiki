@@ -88,3 +88,22 @@ To do:
 * Run htseq 
 * Run deseq
 
+Retried BWA again, successful 
+
+Ca 5h 
+
+###6/5 
+
+Ran Htseq count, failed 
+
+###7/5 
+
+Ran htseq again, failed
+
+Ca 7h 
+
+###11/5 
+
+Last htseq job ended, checked output and realized there were errors, rerunning again but this time sorted. 
+
+
