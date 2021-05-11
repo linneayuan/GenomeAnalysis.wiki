@@ -104,6 +104,6 @@ Ca 7h
 
 ### 11/5 
 
-Last htseq job ended, checked output and realized there were errors, rerunning again but this time sorted. 
+Last htseq job ended, checked output and realized there were errors, rerunning again. 
 
 
