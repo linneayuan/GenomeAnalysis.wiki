@@ -84,7 +84,7 @@ Trying new script, seems to be working.
 Wrote script for htseq
 
 To do: 
-* Run fastq again (?)
+* Run fastq again
 * Run htseq 
 * Run deseq
 
@@ -106,4 +106,6 @@ Ca 7h
 
 Last htseq job ended, checked output and realized there were errors, rerunning again. 
 
-
+To do: 
+* Run fastq again
+* Run deseq (MA-plot) 
