@@ -113,3 +113,4 @@ To do:
 ### 12/5 
 htseq successful. 
 Ran fastqc on trimmed reads, successful. 
+Deseq2 ran, plotted MA plot
