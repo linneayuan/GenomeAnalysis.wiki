@@ -109,3 +109,7 @@ Last htseq job ended, checked output and realized there were errors, rerunning a
 To do: 
 * Run fastq again
 * Run deseq (MA-plot) 
+
+### 12/5 
+htseq successful. 
+Ran fastqc on trimmed reads, successful. 
