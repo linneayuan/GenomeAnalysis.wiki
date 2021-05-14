@@ -20,7 +20,7 @@ Below is a list of the software that will be used for the different analyses and
 The following diagram describes the workflow for the different analyses and the file formats. 
 
 <p align="center">
-<img scr="https://imgur.com/DAIYgbk"><img src="https://i.imgur.com/DAIYgbk.png" width="600"/>
+<img src="https://i.imgur.com/DAIYgbk.png" width="600"/>
 </p>
 
 ## Data
