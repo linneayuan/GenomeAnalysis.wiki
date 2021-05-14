@@ -1,6 +1,6 @@
 Welcome to the GenomeAnalysis wiki!
 
-This repository is for the course Genome Analysis. This project aims to reproduce the study [Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum](https://pubmed-ncbi-nlm-nih-gov.ezproxy.its.uu.se/29150517/)
+This repository is for the course Genome Analysis. This project aims to reproduce the study [Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum](https://pubmed-ncbi-nlm-nih-gov.ezproxy.its.uu.se/29150517/). My goal for this project is mainly to learn more about different bioinformatical analyses, and how they are used in this case to study _Leptospirillum ferriphilum_. 
 
 On this wiki there are several pages: 
 
