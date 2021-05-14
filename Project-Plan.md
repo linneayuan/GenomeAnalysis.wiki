@@ -19,7 +19,9 @@ Below is a list of the software that will be used for the different analyses and
 
 The following diagram describes the workflow for the different analyses and the file formats. 
 
-<img scr="https://imgur.com/DAIYgbk"><img src="https://i.imgur.com/DAIYgbk.png" width="500"/>
+<p align="center">
+<img scr="https://imgur.com/DAIYgbk"><img src="https://i.imgur.com/DAIYgbk.png" width="600"/>
+</p>
 
 ## Data
 Pacbio long reads from DNA sequencing will be handled as well as Illumina RNA sequencing reads, both obtained from bacterial samples. The PacBio sequencing data is 10,571 MB large and the Illumina RNA sequencing data is 22,601 MB large. 
