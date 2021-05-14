@@ -10,7 +10,7 @@ _Leptospirillum ferriphilum_ is a strain of bacteria that are important ion oxid
 
 In spite of their many uses, not much has previously been known about the lifestyle of _L.ferriphilum_ due to there only being a draft of the assembled genome available (Christel et al. 2017). Assembling the genome can help elucidate metabolic properties of _L.ferriphilum_, among other things. Additionally, more genetic understanding can help with the adaptation of _L.ferriphilum_ to speed up bioleaching rates and improve the living conditions in bioleaching heaps. 
 
-Reference: Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2017. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T. Applied and Environmental Microbiology 84: e02091-17, /aem/84/3/e02091-17.atom.
+<sub>Reference: Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2017. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T. Applied and Environmental Microbiology 84: e02091-17, /aem/84/3/e02091-17.atom.</sub>
 
 # Wiki structure 
 On this wiki there are several pages: 
