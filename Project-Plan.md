@@ -6,7 +6,7 @@ The main analysis that will be performed in this project are:
 De novo assembly of sequences obtained by PacBio long read sequencing. 
 Transcriptomics analysis and differential expression analysis of _L.ferriphilum_ grown in two different environments. 
 
-Below is a table of the software that will be used for the different analyses and the estimated times. There are some time bottlenecks with the DNA assembly, alignment and differential expression analysis. 
+Below is a list of the software that will be used for the different analyses and the estimated times. There are some time bottlenecks with the DNA assembly, alignment and differential expression analysis. 
 
 * Reads quality control: Inside Canu, ~ 15 min per file 
 * DNA Assembly:  Canu, ~ 11,5 h
@@ -16,6 +16,10 @@ Below is a table of the software that will be used for the different analyses an
 * Aligner (Mapping): BWA, ~ 5 h 
 * Annotation: Prokka
 * Differential expression analysis: Htseq, ~ 8 h, Deseq2
+
+The following image describes the workflow for the different analyses and the file formats. 
+
+<img scr="https://imgur.com/DAIYgbk"><img src="https://i.imgur.com/DAIYgbk.png"/>
 
 ## Data
 Pacbio long reads from DNA sequencing will be handled as well as Illumina RNA sequencing reads, both obtained from bacterial samples. The PacBio sequencing data is 10,571 MB large and the Illumina RNA sequencing data is 22,601 MB large. 
@@ -40,6 +44,7 @@ The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. 
 4/5: RNA mapping 
 
 11/5: Differential expression
- 
+
+24/5: Github wiki and presentation slides
 
 
