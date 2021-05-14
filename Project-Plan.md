@@ -27,6 +27,7 @@ The working directory will be organized with the following things in mind: Data 
 <p align="center">
 <img src="https://i.imgur.com/0b557f5.png" width="500" />
 </p>
+
 ## Time plan 
 The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following deadlines are set for specific steps in this project: 
 
