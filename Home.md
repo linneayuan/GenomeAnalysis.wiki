@@ -4,6 +4,14 @@ Welcome to the GenomeAnalysis wiki!
 
 This repository is for a project the course Genome Analysis. This project aims to reproduce the study [Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum](https://pubmed-ncbi-nlm-nih-gov.ezproxy.its.uu.se/29150517/). My goal for this project is mainly to learn more about different bioinformatical analyses and softwares, and how they are used in this case to study _Leptospirillum ferriphilum_. 
 
+## Theoretical background 
+
+_Leptospirillum ferriphilum_ is a strain of bacteria that are important ion oxidisers and can live in acidic, metal rich environments. They are commonly used in biooxidation tanks for the recovery of gold using biomining. They can also be found in bioleaching heaps when recovering copper from chalcopyrite. (Christel et al. 2017)
+
+In spite of their many uses, not much has previously been known about the lifestyle of _L.ferriphilum_ due to there only being a draft of the assembled genome available (Christel et al. 2017). Assembling the genome can help elucidate metabolic properties of _L.ferriphilum_, among other things. Additionally, more genetic understanding can help with the adaptation of _L.ferriphilum_ to speed up bioleaching rates and improve the living conditions in bioleaching heaps. 
+
+Reference: Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2017. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T. Applied and Environmental Microbiology 84: e02091-17, /aem/84/3/e02091-17.atom.
+
 # Wiki structure 
 On this wiki there are several pages: 
 
@@ -18,6 +26,4 @@ A section for the genomic analyses explaining the methods, displaying the result
 
 * **Transcriptomic analysis** <br/> 
 A section for the transcriptomic analysis also explaining the methods, displaying results, and containing a short discussion of the results for each analysis. 
-
-# Theoretical background
 
