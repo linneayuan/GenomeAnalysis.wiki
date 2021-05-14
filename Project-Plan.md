@@ -24,9 +24,9 @@ Pacbio long reads from DNA sequencing will be handled as well as Illumina RNA se
 In order to keep good organization over the course of the project, a few measures will be taken. The data will be stored so that it is interpretable by external parties and also so that it can be handled effectively. This will be done by, for instance, giving informative names, maintaining consistency, avoiding the use of spaces etc. The metadata will be stored in Excel sheets in a format that can be read by computers and that is understandable to external parties.  
 
 The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage. Below is a diagram of the structure of the main directories. 
-
+<p align="center">
 <img src="https://i.imgur.com/0b557f5.png" width="500" />
-
+</p>
 ## Time plan 
 The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following deadlines are set for specific steps in this project: 
 
