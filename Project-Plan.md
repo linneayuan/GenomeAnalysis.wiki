@@ -18,12 +18,14 @@ Below is a table of the software that will be used for the different analyses an
 * Differential expression analysis: Htseq, ~ 8 h, Deseq2
 
 ## Data
-Pacbio long reads från DNA sequencing will be handled as well as Illumina RNA sequencing reads, both obtained from bacterial samples. The PacBio sequencing data is 10,571 MB large and the Illumina RNA sequencing data is 22,601 MB large. 
+Pacbio long reads from DNA sequencing will be handled as well as Illumina RNA sequencing reads, both obtained from bacterial samples. The PacBio sequencing data is 10,571 MB large and the Illumina RNA sequencing data is 22,601 MB large. 
 
 ### Data handling
 In order to keep good organization over the course of the project, a few measures will be taken. The data will be stored so that it is interpretable by external parties and also so that it can be handled effectively. This will be done by, for instance, giving informative names, maintaining consistency, avoiding the use of spaces etc. The metadata will be stored in Excel sheets in a format that can be read by computers and that is understandable to external parties.  
 
-The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage
+The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage. Below is a diagram of the structure of the main directories. 
+
+![](https://imgur.com/0b557f5)
 
 ## Time plan 
 The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following deadlines are set for specific steps in this project: 
