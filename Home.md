@@ -16,7 +16,7 @@ In spite of their many uses, not much has previously been known about the lifest
 The project was executed in two different parts: a genomic analysis where the DNA reads were assembled, evaluated, and annotated, and a transcriptomic analysis where RNA reads were pre-processed and evaluated and a differential expression analysis was performed. For a more detailed explanation of the workflow and softwares, view the Project plan. 
 
 # Wiki structure 
-On this wiki there are several pages: 
+On this wiki the following pages can be found: 
 
 * **Project plan** <br/>
 A plan of how the project was to be executed. This includes data handling, time management, a short introduction, and a description of the workflow, as well as the different file formats of each analysis. 
@@ -30,3 +30,5 @@ A section for the genomic analyses explaining the methods, displaying the result
 * **Transcriptomic analysis** <br/> 
 A section for the transcriptomic analysis also explaining the methods, displaying results, and containing a short discussion of the results for each analysis. 
 
+* **Conclusion** <br/> 
+Contains a more general discussion of the results and a final conclusion. 
