@@ -25,7 +25,7 @@ In order to keep good organization over the course of the project, a few measure
 
 The working directory will be organized with the following things in mind: Data and code files will be kept separately, the files will be given unique and informative names and large files will be compressed to save storage. Below is a diagram of the structure of the main directories. 
 
-![dir](https://imgur.com/0b557f5)
+![dir](https://i.imgur.com/0b557f5.png)
 
 ## Time plan 
 The time span for this project is from the 26/3 to 19/5. This is about 7 weeks. The following deadlines are set for specific steps in this project: 
