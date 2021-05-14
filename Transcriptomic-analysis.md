@@ -6,3 +6,7 @@
 # Pre-processing
 
 # Quality control 
+
+# Mapping 
+
+# Differential expression analysis 
