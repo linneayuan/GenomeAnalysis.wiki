@@ -49,7 +49,7 @@ The Mummer plot showed that the assembly and the reference are both very similar
 
 The Quast results also show that the assembly and the reference are very similar. The cumulative length plot shows that the assembly and contig 1 and the match, which also further strengthens the result from MUMmer. The GC content is also very similar, and there were no misalignments. 
 
-This means that the assembly was successful and further analyses can be made. 
+This means that the assembly was acceptable and further analyses can be made. 
 
 
 # Annotation
