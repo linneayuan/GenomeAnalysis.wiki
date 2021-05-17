@@ -38,11 +38,19 @@ The results from Mummerplot are shown in the dotplot below:
 <img src="https://raw.githubusercontent.com/linneayuan/GenomeAnalysis/main/code/results/mummer_results/mummer2.png" width="600"/>
 </p>
 
-The results from Quast can be found in this report, and two of the generated plots are shown below: 
+The results from Quast can be found in [this report](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/results/quast_results/results_2021_04_15_12_03_44/report.txt), and two of the generated plots are shown below: 
 <p align="center">
 <img src="https://i.imgur.com/XRznX6s.png" width="600"/>
-<img scr="https://i.imgur.com/C4hbjPW.png" width="600"/>
+<img src="https://i.imgur.com/C4hbjPW.png" width="600"/>
 </p>
+
+## Discussion
+The Mummer plot showed that the assembly and the reference are both very similar since there is a straight line going right through. This also means that the assembly and reference both started in the same place since there isn’t a break in the line. This could have been different since the genome is circular. 
+
+The Quast results also show that the assembly and the reference are very similar. The cumulative length plot shows that the assembly and contig 1 and the match, which also further strengthens the result from MUMmer. The GC content is also very similar, and there were no misalignments. 
+
+This means that the assembly was successful and further analyses can be made. 
+
 
 # Annotation
 
