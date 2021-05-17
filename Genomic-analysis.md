@@ -9,10 +9,10 @@ According to the Canu documentation, Canu is a whole-genome shotgun de novo asse
 ## Method
 Canu was run using this [script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/assembly_script.sh). 
 
-With the flags specifying: 
--p the prefix for the output files 
--d the output directory 
--pacbio the technology used for the input reads
+With the flags specifying: <br>
+-p the prefix for the output files <br>
+-d the output directory <br>
+-pacbio the technology used for the input reads <br>
 
 As well as the parameter genomeSize specifying the approximate genome size. 
 
