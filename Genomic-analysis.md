@@ -25,6 +25,24 @@ The result of the assembly was one contig with a total length of 2574017 bp.
 It’s hard to draw any conclusions about the assembly before doing a quality check. However, the assembly has roughly the same length as the papers contig 1 which had a length of 2,569,357 bp. In the paper, they also got a second contig, but they seemed unsure about its origin and excluded it. Therefore, I decided to move on with the next analysis. 
 
 # Assembly evaluation
+Two different softwares were used for the assembly evaluation: Mummerplot and Quast. Mummerplot is a plotting tool for the MUMmer package. MUMmer (is an aligner which, according to its manual, uses a suffix tree algorithm which makes it useful for efficiently aligning larger files. This means that a reference is needed. It identifies the Maximum Unique Matches between the two input sequences. Quast (QUality ASsessment Tool) is a tool that evaluates assemblies. The documentation says that this is done by calculating several metrics, and it can be used both with and without a reference. 
+
+## Method
+[This script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/mummer_script.sh) was used to run MUMmer, and then [this script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/mummerplot_plot.sh) was used to run Mummerplot. [This script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/quast_script.sh) was then used to run Quast.
+
+For both methods, the paper’s finished assembly was used as reference. 
+
+## Results
+The results from Mummerplot are shown in the dotplot below: 
+<p align="center">
+![](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/results/mummer_results/mummer2.png?raw=true)
+</p>
+
+The results from Quast can be found in this report, and two of the generated plots are shown below: 
+<p align="center">
+[Imgur](https://i.imgur.com/XRznX6s.png)
+[Imgur](https://i.imgur.com/C4hbjPW.png)
+</p>
 
 # Annotation
 
