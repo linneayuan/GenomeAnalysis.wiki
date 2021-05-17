@@ -35,7 +35,7 @@ For both methods, the paper’s finished assembly was used as reference.
 ## Results
 The results from Mummerplot are shown in the dotplot below: 
 <p align="center">
-![](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/results/mummer_results/mummer2.png?raw=true)
+<img scr="https://github.com/linneayuan/GenomeAnalysis/blob/main/code/results/mummer_results/mummer2.png?raw=true" width="600")
 </p>
 
 The results from Quast can be found in this report, and two of the generated plots are shown below: 
