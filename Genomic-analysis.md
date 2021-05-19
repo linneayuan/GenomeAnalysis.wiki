@@ -80,12 +80,19 @@ This picture shows a snapshot of what was seen in IGV of the gff file.
 In order to decide if the annotation was acceptable it was compared to the annotation results from the paper. The paper mentioned a nif cluster that was found in the completed genome as opposed to the existing draft genome. A part of this cluster is shown in the IGV view above which is a good sign that the assemblies and annotations are similar. The comparison of the numerical outputs were also similar:
 
 | Prokka results | Papers results |
+
 | --- | --- |
+
 | CDS: 2579 | CDS: 2541 |
+
 | CRISPR: 1 | CRISPR: 1 |
+
 | rRNA: 6 | rRNA: 6 |
+
 | tRNA: 48 | tRNA:48 |
+
 | tmRNA: 1 | tmRNA: 1 |
+
 
 This means that the gff file can be further used in the transcriptomic analysis in the mapping process. 
 
