@@ -82,7 +82,11 @@ In order to decide if the annotation was acceptable it was compared to the annot
 | Prokka results | Paper's results |
 | --- | --- |
 | CDS: 2579 | CDS: 2541 |
-| git diff | Show file differences that haven't been staged |
+| CRISPR: 1 | CRISPR: 1 |
+| rRNA: 6 | rRNA: 6 |
+| tRNA: 48 | tRNA: 48 |
+| tmRNA: 1 | tmRNA: 1 |
+
 
 This means that the gff file can be further used in the transcriptomic analysis in the mapping process. 
 
