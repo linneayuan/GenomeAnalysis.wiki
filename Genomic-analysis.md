@@ -53,5 +53,40 @@ This means that the assembly was acceptable and further analyses can be made.
 
 
 # Annotation
+The annotation was done with Prokka, which is an annotation tool for prokaryotic genomes.
+
+## Method 
+[This script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/prokka_script.sh) was used to run Prokka. The output included a gff file that was viewed in IGV (interactive genomics viewer). 
+
+## Results
+The txt file output from the annotation showed the following results: 
+
+| Prokka results |
+| --- |
+| contigs: 1 |
+| bases: 2574017 | 
+| CDS: 2579 | 
+| CRISPR: 1 | 
+| rRNA: 6 | 
+| tRNA: 48 | 
+| tmRNA: 1 | 
+
+This picture shows a snapshot of what was seen in IGV of the gff file. 
+<p align="center">
+<img src="https://i.imgur.com/i9aJHEX.png" width="800" />
+</p>
+
+## Discussion 
+In order to decide if the annotation was acceptable it was compared to the annotation results from the paper. The paper mentioned a nif cluster that was found in the completed genome as opposed to the existing draft genome. A part of this cluster is shown in the IGV view above which is a good sign that the assemblies and annotations are similar. The comparison of the numerical outputs were also similar:
+
+| Prokka results | Papers results
+| --- | --- |
+| CDS: 2579 | CDS: 2541 |
+| CRISPR: 1 | CRISPR: 1 |
+| rRNA: 6 | rRNA: 6 |
+| tRNA: 48 | tRNA:48 |
+| tmRNA: 1 | tmRNA: 1 |
+
+This means that the gff file can be further used in the transcriptomic analysis in the mapping process. 
 
 # Synteny comparison 
