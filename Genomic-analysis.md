@@ -98,7 +98,9 @@ The synteny comparison was done locally in the browser-based aligner Blastn.
 
 ## Results
 The alignment had a sequence identity 92.95%. The following dot plot was generated. 
+<p alignment="center">
 <img src="https://i.imgur.com/fjEXZOz.png" width="600" />
+</p>
 
 ## Discussion 
 The alignment's high percentage identity and dot plot both indicate that the sequences are similar and that there is synteny between the two strains. There are however also some indels shown in the dot plot and an inversion. The prominent indel could be the _nif_ cluster that was found in the assembly, but not in ML-04. 
