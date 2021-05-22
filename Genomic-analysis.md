@@ -98,7 +98,7 @@ The synteny comparison was done locally in the browser-based aligner Blastn.
 
 ## Results
 The alignment had a sequence identity 92.95%. The following dot plot was generated. 
-<p alignment="center">
+<p align="center">
 <img src="https://i.imgur.com/fjEXZOz.png" width="600" />
 </p>
 
