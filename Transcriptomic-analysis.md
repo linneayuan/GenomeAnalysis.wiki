@@ -20,6 +20,26 @@ The output was 4 different files per sample: <br/>
 The results of the trimming were determined in the quality control described in the next section.
 
 # Quality control 
+The qualities of the RNA reads were assessed before and after trimming. This was done using FastQC which is a software that does quality control checks on data from high throughput sequencing methods.
+
+## Method 
+Fast QC before the trimming was run with [this script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/qc_rna_script.sh), and after the trimming, it was run with [this script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/qc_rna_trimmed.sh). The input files before trimming were the RNA raw reads. After trimming the input files were the output files from the previous step with Trimmomatic.
+
+## Results
+The results were html files for each of the different input files with multiple figures and tables of information about the reads. The following images show the per base sequence quality of the reads.
+
+Before trimming: 
+<p align="center">
+<img src="https://i.imgur.com/x2CQrXs.png" width="800"/>
+</p>
+
+After trimming: 
+<p align="center">
+<img src="https://i.imgur.com/Fn1ZWCb.png" width="800"/>
+</p>
+
+## Discussion 
+There is a clear improvement in the sequence quality after trimming. Before trimming, there were poor quality scores that were less than 20, but afterwards the scores are all above 26. So the trimmed reads are better quality and will be used in the analysis moving forward.
 
 # Mapping 
 
