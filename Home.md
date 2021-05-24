@@ -31,4 +31,4 @@ A section for the genomic analyses explaining the methods, displaying the result
 A section for the transcriptomic analysis also explaining the methods, displaying results, and containing a short discussion of the results for each analysis. 
 
 * **Conclusion** <br/> 
-Contains a more general discussion of the results and a final conclusion. 
+Contains a summary, short, more general discussion of the results, and a final conclusion. 
