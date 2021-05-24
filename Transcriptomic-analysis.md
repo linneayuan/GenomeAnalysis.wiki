@@ -39,8 +39,18 @@ After trimming:
 </p>
 
 ## Discussion 
-There is a clear improvement in the sequence quality after trimming. Before trimming, there were poor quality scores that were less than 20, but afterwards the scores are all above 26. So the trimmed reads are better quality and will be used in the analysis moving forward.
+There is a clear improvement in the sequence quality after trimming. Before trimming, there were poor quality scores that were less than 20, but afterward the scores are all above 26. So the trimmed reads are better quality and will be used in the analysis moving forward.
 
 # Mapping 
+The mapping was done with BWA (Burrows-Wheeler Alignment Tool). According to the BWA manual, it maps low-divergent sequences against a reference. It is a package that contains multiple algorithms. The algorithm used in this case was BWA-MEM which has a good performance on Illumina reads. 
+
+## Method
+[This script](https://github.com/linneayuan/GenomeAnalysis/blob/main/code/bwa_script.sh) was used to run BWA. The script sets up an index and then iterates through a text file containing the prefixes of the different sample names. The input files are the trimmed paired reads of each sample. The BWA command was piped with samtools sort, which returns an ordered bam file and avoids an intermediate step of creating a large sam file which saves space.
+
+## Results
+The resulting files were sorted bam files for each read. 
+
+## Discussion
+These bam files were then used for read counting and differential expression analysis. 
 
 # Differential expression analysis 
