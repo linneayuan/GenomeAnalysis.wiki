@@ -53,4 +53,4 @@ The resulting files were sorted bam files for each read.
 ## Discussion
 These bam files were then used for read counting and differential expression analysis. 
 
-# Differential expression analysis 
+# Differential expression analysis
