@@ -13,7 +13,7 @@ In spite of their many uses, not much has previously been known about the lifest
 <sub>Reference: Christel S, Herold M, Bellenberg S, El Hajjami M, Buetti-Dinh A, Pivkin IV, Sand W, Wilmes P, Poetsch A, Dopson M. 2017. Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T. Applied and Environmental Microbiology 84: e02091-17, /aem/84/3/e02091-17.atom.</sub>
 
 ## General method 
-The project was executed in two different parts: a genomic analysis where the DNA reads were assembled, evaluated, and annotated, and a transcriptomic analysis where RNA reads were pre-processed and evaluated and a differential expression analysis was performed. For a more detailed explanation of the workflow and softwares, view the Project plan. 
+The project was executed in two different parts: a genomic analysis where the DNA reads were assembled, evaluated, and annotated, and a transcriptomic analysis where RNA reads were pre-processed and evaluated, and a differential expression analysis was performed. Most of the analyses were run using the command line and batch jobs on the high-performance computer at Uppsala university, UPPMAX. In other cases the alternative method is specified in the sections of each analysis. For an overview of the general workflow and softwares used, view the Project plan. 
 
 # Wiki structure 
 On this wiki the following pages can be found: 
