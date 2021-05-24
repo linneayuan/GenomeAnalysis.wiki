@@ -79,7 +79,17 @@ The resulting MA-plot, as well as the table of the genes and their logFC values,
 <p align="center">
 <img src="https://i.imgur.com/5PTEjPl.png" width="600" />
 
+| Gene (continuous) | logFC |
+| --- | --- |
+| Sulfite reductase [ferredoxin] | 5.250 |
+| Adenylylsulfate reductase subunit beta | 4.540 |
+| Adenylylsulfate reductase subunit alpha | 4.490 |
 
+| Gene (batch) | logFC |
+| --- | --- |
+| Cation efflux system protein CusA | -4.870 |
+| Cation efflux system protein CusA | -4.500 |
+| Cation efflux system protein CusB | -5.030 |
 
 </p>
 
